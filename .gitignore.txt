@@ -1,0 +1,2 @@
+# Ignore specific file
+copilot-instructions.md
